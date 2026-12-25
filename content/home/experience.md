@@ -38,7 +38,7 @@ experience:
     company_logo: osu
     location: Oklahoma
     date_start: '2022-12-01'
-    date_end: ''  # TODO: enter the end date as 'YYYY-MM-DD'; while empty, this displays as "Present"
+    date_end: '2026-05-15'
     description: |2-
       * Taught Introductory Statistics and Intermediate Statistical Analysis
 
