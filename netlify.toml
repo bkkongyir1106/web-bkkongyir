@@ -19,3 +19,14 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# Keep links to the renamed publication pages working
+[[redirects]]
+  from = "/publication/osafoagyare-bayes-2020/*"
+  to = "/publication/agbemade-road-accident-severity-2024/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/publication/osafoagyare-expectile-factorization-2024/*"
+  to = "/publication/kongyir-home-prices-2024/:splat"
+  status = 301
