@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Benedict Kuunaa-eguo Kongyir
+title: Benedict Kongyir
 
 # Is this the primary user of the site?
 superuser: true
