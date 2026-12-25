@@ -6,12 +6,12 @@ title: Benedict Kuunaa-eguo Kongyir
 superuser: true
 
 # Role/position/tagline
-role: PhD Candidate in Statistics
+role: Visiting Assistant Professor in Statistics
 
 # Organizations/Affiliations to show in About widget
 organizations:
-- name: Oklahoma State University
-  url: https://go.okstate.edu/
+- name: Gustavus Adolphus College
+  url: https://gustavus.edu/
 
 # Short bio (displayed in user profile at end of posts)
 bio: " "
@@ -28,7 +28,7 @@ education:
   courses:
   - course: PhD in Statistics
     institution: Oklahoma State University
-    year: 2026 (Expected)
+    year: 2026
     
   - course: MS in Mathematics
     institution: Youngstown State University, Ohio
@@ -61,7 +61,7 @@ social:
   link: https://github.com/bkkongyir1106
 - icon: linkedin
   icon_pack: fab
-  link: https://www.linkedin.com/in/
+  link: https://www.linkedin.com/in/benedictkongyir
 
 # Link to a PDF of your resume/CV.
 # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.toml`, 
