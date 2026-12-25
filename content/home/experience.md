@@ -33,7 +33,7 @@ experience:
         
         * Teach applied statistics and data analysis, including statistical inference, visualization, and interpretation
 
-- title: Statistics Instructor
+  - title: Statistics Instructor
     company: Oklahoma State University 
     company_url: https://cas.okstate.edu/statistics/
     company_logo: osu
