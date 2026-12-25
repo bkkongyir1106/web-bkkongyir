@@ -11,12 +11,11 @@ item:
   date_end: ""
   date_start: "2026-06-10"
   description: ""
-  organization: Oklahoma State University
+  organization: Southern Regional Conference on Statistics
   organization_url: https://www.srcos.org/sure-2026
   title: R.L. Anderson Graduate Student Poster Award Winner
   icon: university  # Default academic icon
   url: 
-
 
   - certificate_url: ''
   date_end: ""
