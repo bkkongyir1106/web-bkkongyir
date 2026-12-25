@@ -7,7 +7,7 @@ title: 'Honors & Awards'
 date_format: Jan 2006
 
 item:
-- certificate_url: ''
+  - certificate_url: ''
   date_end: ""
   date_start: "2026-06-10"
   description: ""
