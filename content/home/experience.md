@@ -31,7 +31,7 @@ experience:
     date_end: ''
     description: |2-
         
-        * •	Teach applied statistics and data analysis, including statistical inference, visualization, and interpretation
+        * Teach applied statistics and data analysis, including statistical inference, visualization, and interpretation
 
 - title: Statistics Instructor
     company: Oklahoma State University 
