@@ -9,8 +9,8 @@ headless: true
 # Order that this section appears on the page.
 weight: 40
 
-title: Working Experience
-subtitle:
+title: Work Experience
+subtitle: ''
 
 # Date format for experience
 #   Refer to https://wowchemy.com/docs/customization/#date-format
@@ -30,58 +30,50 @@ experience:
     date_start: '2026-08-15'
     date_end: ''
     description: |2-
-        
-        * Teach applied statistics and data analysis, including statistical inference, visualization, and interpretation
+      * Teach applied statistics and data analysis, including statistical inference, visualization, and interpretation
 
   - title: Statistics Instructor
-    company: Oklahoma State University 
+    company: Oklahoma State University
     company_url: https://cas.okstate.edu/statistics/
     company_logo: osu
     location: Oklahoma
     date_start: '2022-12-01'
-    date_end: ''
+    date_end: ''  # TODO: enter the end date as 'YYYY-MM-DD'; while empty, this displays as "Present"
     description: |2-
-        
-        * Taught Introductory Statistics and Intermediate Statistical Analysis
-          
+      * Taught Introductory Statistics and Intermediate Statistical Analysis
+
   - title: Actuarial Intern
-    company: Milliman Life Technology Solutions(LTS)
+    company: Milliman Life Technology Solutions (LTS)
     company_url: https://us.milliman.com/en
     company_logo: milliman
     location: Chicago
     date_start: '2024-06-20'
     date_end: '2024-08-15'
     description: |2-
- 
-        * Analyzed model sensitivity and economic impact to identify drivers of financial risk and inform reserve adequacy assessment
- 
-        * Built a Python scenario-generation tool used for model pre-production testing; reducing runtime by more than 90%
+      * Analyzed model sensitivity and economic impact to identify drivers of financial risk and inform reserve adequacy assessment
+      * Built a Python scenario-generation tool used for model pre-production testing, reducing runtime by more than 90%
 
   - title: Actuarial Intern
-    company: Milliman Life Technology Solutions(LTS)
+    company: Milliman Life Technology Solutions (LTS)
     company_url: https://us.milliman.com/en
     company_logo: milliman
     location: Chicago
     date_start: '2023-06-20'
     date_end: '2023-08-15'
     description: |2-
-
-       * Created a Power BI yield-curve dashboard using SQL-based data extraction, supporting scenario selection and asset-liability management analysis.
-       * Analyzed liquidity and illiquidity across market structures to support scenario design and pricing-related risk reviews.
-
+      * Created a Power BI yield-curve dashboard using SQL-based data extraction, supporting scenario selection and asset-liability management analysis
+      * Analyzed liquidity and illiquidity across market structures to support scenario design and pricing-related risk reviews
 
   - title: Actuarial Intern
-    company: Milliman Milliman Financial Risk Management(FRM)
+    company: Milliman Financial Risk Management (FRM)
     company_url: https://us.milliman.com/en
     company_logo: milliman
     location: Chicago
     date_start: '2022-06-20'
     date_end: '2022-08-15'
     description: |2-
-
-        * Automated attribution report analysis in Excel VBA, reducing reporting time and manual errors about 90%
- 
-        * Automated financial disclosure production with Excel VBA, ensuring efficiency, and reducing reporting time by about 90%
+      * Automated attribution report analysis in Excel VBA, reducing reporting time and manual errors by about 90%
+      * Automated financial disclosure production in Excel VBA, reducing reporting time by about 90%
 
   - title: Summer Actuarial Intern
     company: CAS Student Central
@@ -91,13 +83,14 @@ experience:
     date_start: '2021-06-28'
     date_end: '2021-08-14'
     description: |2-
-        Casualty Actuarial Society P&C training in:
-        * Property and Casualty Basics
-        * Excel Data Visualization
-        * Rate Making, Reserving
-        * Predictive Modeling
-        * Soft Skills
-        * Auto Safety Features Case Competition.
+      Casualty Actuarial Society P&C training in:
+
+      * Property and Casualty Basics
+      * Excel Data Visualization
+      * Rate Making and Reserving
+      * Predictive Modeling
+      * Soft Skills
+      * Auto Safety Features Case Competition
 
   - title: Mathematics Teacher
     company: St. Francis Xavier Minor Seminary
@@ -107,9 +100,8 @@ experience:
     date_start: '2017-09-15'
     date_end: '2019-07-14'
     description: |2-
-        * Prepared and taught High school Statistics, Trigonometry, and Calculus.
-        * Assisted in the training of the Science and Maths Quiz team in mathematics for the 2018 National Science and Maths Quiz Competition.
-        
+      * Prepared and taught high school Statistics, Trigonometry, and Calculus
+      * Assisted in training the Science and Maths Quiz team in mathematics for the 2018 National Science and Maths Quiz Competition
 
 design:
   columns: '2'
