@@ -9,6 +9,17 @@ date_format: Jan 2006
 item:
 - certificate_url: ''
   date_end: ""
+  date_start: "2026-06-10"
+  description: ""
+  organization: Oklahoma State University
+  organization_url: https://www.srcos.org/sure-2026
+  title: R.L. Anderson Graduate Student Poster Award Winner
+  icon: university  # Default academic icon
+  url: 
+
+
+  - certificate_url: ''
+  date_end: ""
   date_start: "2025-05-15"
   description: ""
   organization: Oklahoma State University
@@ -16,6 +27,7 @@ item:
   title: VIK Family Research Fellowship
   icon: university  # Default academic icon
   url: https://cas.okstate.edu/statistics/site_files/documents/newsletters/stat_newsletter2018.pdf
+
 
 - certificate_url: ''
   date_end: ""
