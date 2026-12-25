@@ -14,7 +14,7 @@ item:
   organization: Southern Regional Conference on Statistics
   organization_url: https://www.srcos.org/sure-2026
   title: R.L. Anderson Graduate Student Poster Award Winner
-  icon: SRCOS  # Default academic icon
+  icon: university  # Default academic icon
   url:
 
 - certificate_url: ''
@@ -24,7 +24,7 @@ item:
   organization: Southern Regional Conference on Statistics
   organization_url: https://www.srcos.org/sure-2026
   title: Boyd Harshbarger Travel Award Winner
-  icon: SRCOS  # Default academic icon
+  icon: university  # Default academic icon
   url: 
 
 - certificate_url: ''
