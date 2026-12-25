@@ -22,7 +22,18 @@ date_format: Jan 2006
 #   Leave `date_end` empty if it's your current employer.
 #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
 experience:
-  - title: Statistics Instructor
+  - title: Visiting Assistant Professor in Statistics
+    company: Gustavus Adolphus College
+    company_url: https://gustavus.edu/
+    company_logo: gustavus
+    location: Minnesota
+    date_start: '2026-08-15'
+    date_end: ''
+    description: |2-
+        
+        * •	Teach applied statistics and data analysis, including statistical inference, visualization, and interpretation
+
+- title: Statistics Instructor
     company: Oklahoma State University 
     company_url: https://cas.okstate.edu/statistics/
     company_logo: osu
@@ -31,9 +42,8 @@ experience:
     date_end: ''
     description: |2-
         
-        * Designed the course syllabus, selected instructional materials, and structured the curriculum to align with departmental learning objectives.
-        * Delivered lectures and facilitated in-class problem-solving sessions to promote conceptual understanding and mathematical reasoning.
-        * Developed, administered, and graded assignments, quizzes, and exams; provided timely and constructive feedback to support student progress.
+        * Taught Introductory Statistics and Intermediate Statistical Analysis
+          
   - title: Actuarial Intern
     company: Milliman Life Technology Solutions(LTS)
     company_url: https://us.milliman.com/en
@@ -42,9 +52,10 @@ experience:
     date_start: '2024-06-20'
     date_end: '2024-08-15'
     description: |2-
-        * Conducted detailed quantitative analysis to assess the impact of using varying spot rates on financial projections.
-        * Created a tool for scenario generation for model pre-production. My tool enables the rapid and flexible generation of diverse scenarios, enhancing the model's robustness and facilitating more               accurate and informed decision-making.
-        * Conducted a Kolmogorov-Smirnov test to test if random numbers from a scenario generation are uniformly distributed. This ensures the validity and reliability of the model projections.
+ 
+        * Analyzed model sensitivity and economic impact to identify drivers of financial risk and inform reserve adequacy assessment
+ 
+        * Built a Python scenario-generation tool used for model pre-production testing; reducing runtime by more than 90%
 
   - title: Actuarial Intern
     company: Milliman Life Technology Solutions(LTS)
@@ -54,10 +65,10 @@ experience:
     date_start: '2023-06-20'
     date_end: '2023-08-15'
     description: |2-
-        * Developed an interactive dashboard of yield curves using Microsoft Power BI as a basis for a yield curve scenario generation process.
-        * Compiled different yield rates from various sources using Microsoft Excel VBA to create a report on the performance of the US stock market.
-        * Calculated shocks from the zero coupon rates using Python, leading to the development of the yield curve scenario generation model for the Bermuda Market Authority.
-        * Conducted in-depth analysis into the liquidity and illiquidity of three different market structures, revealing interesting but important information about the performance of the various markets.
+
+       * Created a Power BI yield-curve dashboard using SQL-based data extraction, supporting scenario selection and asset-liability management analysis.
+       * Analyzed liquidity and illiquidity across market structures to support scenario design and pricing-related risk reviews.
+
 
   - title: Actuarial Intern
     company: Milliman Milliman Financial Risk Management(FRM)
@@ -67,10 +78,10 @@ experience:
     date_start: '2022-06-20'
     date_end: '2022-08-15'
     description: |2-
-        * Streamlined and automated attribution reports analysis using Excel VBA, leading to about 30% reduction in reporting time.
-        * Automated the process of producing financial disclosures using Excel VBA, resulting in efficiency in producing financial disclosures and reducing reporting time by about 60\%.
-        * Created a program for updating the billing books using Excel VBA, improving the accuracy rate to about 98\%.
 
+        * Automated attribution report analysis in Excel VBA, reducing reporting time and manual errors about 90%
+ 
+        * Automated financial disclosure production with Excel VBA, ensuring efficiency, and reducing reporting time by about 90%
 
   - title: Summer Actuarial Intern
     company: CAS Student Central
