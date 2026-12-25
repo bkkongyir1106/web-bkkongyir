@@ -97,6 +97,8 @@ Outside academics, I enjoy listening to music and engaging in meaningful convers
 
 Click for more:
 
+[New Faculty Spotlight: Benedict Kongyir](https://provost.blog.gustavus.edu/category/faculty-activities/)
+
 [Study International](https://studyinternational.com/news/nobel-peace-prize/)
 
 [YFMJ](https://www.youtube.com/watch?v=xGNqkI32yX0)
